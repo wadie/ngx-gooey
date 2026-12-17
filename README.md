@@ -7,7 +7,7 @@
 <h1 align="center">The gooey effect for Angular</h1> 
 </p>
 
-The 'gooey effect' has been made popular by various (amazing) blogposts over the years. This tiny component makes it easy to use within Angular applications, and has improved the implementation. It is standalone-first and ready for Angular 21.
+The 'gooey effect' has been made popular by various (amazing) blogposts over the years. This tiny component makes it easy to use within Angular applications, and has improved the implementation. It is standalone-first and ready for Angular 22.
 
 ## 📦 Installation
 
@@ -15,7 +15,7 @@ The 'gooey effect' has been made popular by various (amazing) blogposts over the
 npm install ngx-gooey
 ```
 
-## 🚀 Usage (Angular 21)
+## 🚀 Usage (Angular 22)
 
 ### Standalone components (recommended)
 
@@ -103,6 +103,7 @@ export class AppModule {}
 
 | ngx-gooey Version | Angular Version |
 |-------------------|-----------------|
+| 22.x.x | Angular 22 |
 | 21.x.x | Angular 21 |
 | 20.x.x | Angular 20 |
 | 19.x.x | Angular 19 |
