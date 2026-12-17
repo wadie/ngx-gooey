@@ -1,5 +1,3 @@
-# {{ NgDocPage.title }}
-
 A few links with some inspiring shape blobbing action.
 
 - 👉 [Blobs by Misaki Nakano](https://codepen.io/mnmxmx/full/VjjvEq)

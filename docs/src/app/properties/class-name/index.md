@@ -1,5 +1,3 @@
-# {{ NgDocPage.title }}
-
 You can forward a `className` and/or `style` property to the component, which will be applied to the top-level element.
 
 ```html

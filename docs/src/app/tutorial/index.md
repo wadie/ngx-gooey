@@ -1,5 +1,3 @@
-# {{ NgDocPage.title }}
-
 A step-by-step walkthrough of building the dotted loader from the examples.
 
 ## 1. Import the component

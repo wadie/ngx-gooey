@@ -1,5 +1,3 @@
-# {{ NgDocPage.title }}
-
 Controls how strongly shapes blob together. Accepts `'weak'`, `'medium'` (default) or `'strong'`.
 
 ```html
