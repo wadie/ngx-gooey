@@ -1,4 +1,4 @@
-# [![npm version](http://img.shields.io/npm/v/ngx-gooey.svg)](https://npmjs.org/package/ngx-gooey) [![StackBlitz](https://img.shields.io/badge/stackblitz-online-orange.svg)](https://stackblitz.com/edit/ngx-gooey)
+# [![npm version](http://img.shields.io/npm/v/ngx-gooey.svg)](https://npmjs.org/package/ngx-gooey) [![StackBlitz](https://img.shields.io/badge/stackblitz-online-orange.svg)](https://stackblitz.com/github/wadie/ngx-gooey/tree/main/demo?file=src/main.ts)
 
 <p align="center">
   <img alt="Preview" src="docs/assets/preview.gif" height="260" width="260">
