@@ -9,15 +9,15 @@
         "./ng-doc/demo/*"
       ]
     },
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
     "esModuleInterop": true,
     "sourceMap": true,
     "declaration": false,
     "experimentalDecorators": true,
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "importHelpers": true,
+    "strict": false,
     "target": "ES2022",
     "useDefineForClassFields": false,
     "skipLibCheck": true,
